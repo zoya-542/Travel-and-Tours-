@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueVista - Travel and Tours | Travel and Tourism Pakistan</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#FFFFFF;color:#0C4A6E}
+a{text-decoration:none;color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 6%;background:#FFFFFF;border-bottom:2px solid #7DD3FC;box-shadow:0 4px 20px #38BDF833;position:sticky;top:0;z-index:100}
+.logo{font-size:26px;font-weight:900;color:#0284C7;line-height:1}
+.logo span{color:#38BDF8;font-size:11px;letter-spacing:3px;font-weight:600}
+nav ul{display:flex;gap:22px;list-style:none}
+nav ul li{color:#0C4A6E;cursor:pointer;font-weight:600}
+nav ul li:hover{color:#0284C7}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:50px 6%;background:linear-gradient(135deg,#E0F2FE,#FFFFFF,#BAE6FD);gap:30px}
+.hero-text{flex:1;min-width:280px}
+.hero-text h1{font-size:48px;color:#0284C7;line-height:1.1}
+.hero-text h2{font-size:20px;color:#0369A1;margin:12px 0}
+.hero-text p{color:#475569;line-height:1.6;margin-bottom:22px}
+.btn{padding:13px 28px;border-radius:30px;font-weight:700;border:none;cursor:pointer;display:inline-block}
+.btn-blue{background:linear-gradient(#38BDF8,#0284C7);color:#fff;box-shadow:0 0 25px #38BDF8aa}
+.btn-white{background:#fff;color:#0284C7;border:2px solid #38BDF8;margin-left:10px;box-shadow:0 0 15px #38BDF866}
+.hero-img{flex:1;min-width:280px;text-align:center}
+.hero-img img{width:100%;max-width:420px;border-radius:20px;border:3px solid #fff;box-shadow:0 0 35px #38BDF8aa}
+.section{padding:50px 6%;background:#FFFFFF}
+.section-light{background:#E0F2FE;padding:50px 6%}
+.sec-title{text-align:center;font-size:32px;color:#0284C7;margin-bottom:8px}
+.sec-sub{text-align:center;color:#64748B;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:#fff;border:2px solid #BAE6FD;border-radius:20px;overflow:hidden;text-align:center;padding-bottom:20px;box-shadow:0 8px 25px #38BDF833}
+.card:hover{transform:translateY(-5px);box-shadow:0 0 30px #38BDF8aa}
+.card img{width:100%;height:220px;object-fit:cover}
+.card h3{color:#0284C7;margin:14px 0 5px;font-size:20px}
+.card p{color:#475569;font-size:14px;padding:0 15px;line-height:1.5}
+.price{font-size:20px;font-weight:800;color:#0369A1;margin:10px 0}
+.card button{padding:10px 22px;border-radius:25px;border:none;background:linear-gradient(#38BDF8,#0284C7);color:#fff;font-weight:800;cursor:pointer;box-shadow:0 0 15px #38BDF8aa}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.why-box{background:#fff;border:2px solid #BAE6FD;border-radius:18px;padding:25px;text-align:center;box-shadow:0 8px 20px #38BDF833}
+.why-box h3{color:#0284C7;margin-bottom:8px}
+.why-box p{color:#475569;font-size:14px}
+.form-box{max-width:550px;margin:0 auto;background:#fff;border:2px solid #7DD3FC;border-radius:20px;padding:25px;box-shadow:0 0 30px #38BDF866}
+.form-box input,.form-box select{width:100%;padding:12px;margin:8px 0;border-radius:12px;border:2px solid #BAE6FD;background:#F0F9FF;color:#0C4A6E;outline:none}
+.form-box button{width:100%;padding:13px;border:none;border-radius:30px;background:linear-gradient(#38BDF8,#0284C7);color:#fff;font-weight:800;cursor:pointer;box-shadow:0 0 20px #38BDF8aa}
+footer{padding:30px 6%;text-align:center;background:#E0F2FE;border-top:2px solid #7DD3FC}
+footer h3{color:#0284C7;font-size:22px}
+footer p{color:#475569;margin:10px 0;font-size:14px}
+footer .links a{color:#0284C7;margin:0 12px;font-weight:700}
+@media(max-width:700px){nav ul{display:none}.hero-text h1{font-size:36px}.btn{margin-bottom:10px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">BLUEVISTA<span>TRAVEL AND TOURS</span></div>
+  <ul><li>Home</li><li>Tours</li><li>About</li><li>Contact</li></ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Travel and Tourism<br>Pakistan</h1>
+    <h2>Neela Nazara - BlueVista Travel and Tours</h2>
+    <p>Murree, Hunza, Swat, Naran aur Kashmir - Best Travel and Tours, best hotels, best price. Family tour ya friends trip, sab kuch ek jagah.</p>
+    <a href="#packages" class="btn btn-blue">View Tours ✨</a>
+    <a href="https://wa.me/923000000000" class="btn btn-white">Book on WhatsApp</a>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="BlueVista Travel and Tours">
+  </div>
+</section>
+
+<section class="section" id="packages">
+  <h2 class="sec-title">Our Travel and Tours Packages</h2>
+  <p class="sec-sub">Sab se zyada pasand kiye jane wale tours</p>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800&q=80">
+      <h3>Hunza Valley - 5 Days</h3>
+      <p>Karimabad, Attabad Lake, Passu Cones<br>Hotel + Transport + Breakfast</p>
+      <div class="price">Rs 35,000 / Person</div>
+      <button onclick="book('Hunza Valley 5 Days')">Book Now</button>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80">
+      <h3>Murree + Naran - 3 Days</h3>
+      <p>Mall Road, Patriata, Saif-ul-Malook<br>Hotel + Transport + Breakfast</p>
+      <div class="price">Rs 18,000 / Person</div>
+      <button onclick="book('Murree Naran 3 Days')">Book Now</button>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80">
+      <h3>Swat Valley - 4 Days</h3>
+      <p>Malam Jabba, Kalam, Mahodand Lake<br>Hotel + Transport + Breakfast</p>
+      <div class="price">Rs 25,000 / Person</div>
+      <button onclick="book('Swat Valley 4 Days')">Book Now</button>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80">
+      <h3>Kashmir - Neelum Valley - 4 Days</h3>
+      <p>Keran, Sharda, Arang Kel<br>Hotel + Transport + Breakfast</p>
+      <div class="price">Rs 22,000 / Person</div>
+      <button onclick="book('Kashmir Neelum Valley')">Book Now</button>
+    </div>
+  </div>
+</section>
+
+<section class="section-light">
+  <h2 class="sec-title">Why Choose BlueVista?</h2>
+  <div class="why">
+    <div class="why-box"><div style="font-size:32px">🚌</div><h3>Best Transport</h3><p>AC Coaster, comfortable aur safe safar</p></div>
+    <div class="why-box"><div style="font-size:32px">🏨</div><h3>Best Hotels</h3><p>Saaf aur achhe hotels, family ke liye best</p></div>
+    <div class="why-box"><div style="font-size:32px">💰</div><h3>Best Price</h3><p>Dosron se sasta, quality me best</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="sec-title">Book Your Tour</h2>
+  <p class="sec-sub">Form bharo, hum WhatsApp par rabta karenge</p>
+  <div class="form-box">
+    <input type="text" id="name" placeholder="Apna Naam Likhen">
+    <input type="text" id="phone" placeholder="Mobile Number">
+    <select id="pkg">
+      <option>Hunza Valley - 5 Days</option>
+      <option>Murree + Naran - 3 Days</option>
+      <option>Swat Valley - 4 Days</option>
+      <option>Kashmir - Neelum Valley - 4 Days</option>
+    </select>
+    <input type="date" id="date">
+    <button onclick="sendBooking()">Book Now on WhatsApp</button>
+  </div>
+</section>
+
+<footer>
+  <h3>BLUEVISTA - TRAVEL AND TOURS</h3>
+  <p>Travel and Tourism - Neela Nazara, Yaadgar Safar</p>
+  <div class="links"><a href="#">Instagram</a><a href="#">WhatsApp</a><a href="#">Contact</a></div>
+  <p>© 2027 BlueVista Travel and Tours</p>
+</footer>
+
+<script>
+function book(pkg){ window.open('https://wa.me/923000000000?text=' + encodeURIComponent('Mujhe ' + pkg + ' book karna hai'), '_blank'); }
+function sendBooking(){ var name=document.getElementById('name').value; var pkg=document.getElementById('pkg').value; var date=document.getElementById('date').value; var msg='Assalam-o-Alaikum! Mera naam '+name+' hai. Mujhe '+pkg+' book karna hai. Date: '+date; window.open('https://wa.me/923000000000?text='+encodeURIComponent(msg),'_blank'); }
+</script>
+</body>
+</html>
